@@ -1,5 +1,4 @@
 
-# Security Camera
 ## Plugin for Indigo to view and control security cameras
 
 ***
