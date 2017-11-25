@@ -3,7 +3,7 @@
 
 ***
 
-## Security Camera Overview
+## Overview
 
 This plugin is designed to be used for security cameras that provide access to a refreshing image file.  The refreshing image file can then be used on control pages.  Features Include:
 
