@@ -27,20 +27,6 @@ Capture still images.
 * Capture a single snap shot for a particular camera._
 * Capture a mosaic image showing the last six captured images on a camera._
 
-## Prerequisites
-
-Security Camera requires the Python Image Library module to be installed (Pillow).  This module is not included in the base install of Python and must be manually installed.  
-
-To install, run the following from the terminal: 
-
-		sudo pip install Pillow
-
-If you have issues with the above command you may need to run:
-
-		sudo -H pip install Pillow
-
-Once Pillow is installed, download the Security Camera plugin found here: https://github.com/bkmar1192/SecurityCamera/.  Then follow the instructions for installing a plugin in Indigo.
-
 ## Files
 
 The Security Camera plugin creates several different files that can be used on control pages.  Many of these images are manipulated through running different actions.  
